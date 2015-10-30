@@ -1,0 +1,1 @@
+![](https://github.com/severinsimko/DogBarberShop/blob/master/usecase.jpg?raw=true)
